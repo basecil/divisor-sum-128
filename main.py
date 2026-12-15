@@ -50,7 +50,7 @@ def fac(n,f):
   return
 def sigma(n):
  f={};fac(n,f);a=1
- for p,e in f.items():a*=sum(p**i for i in range(e+1))
+ for p,e in f.items():a*=(p**(e+1)-1)//(p-1)
  return a
 name=os.listdir('/input')[0]
 data=open('/input/'+name,'rb').read().split()
